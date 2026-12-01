@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/rralph21/devops_vitug_ralph_m6-backend:167f03883bea6638523bb3a5fe10c71ffa4de0c6
+          image: ghcr.io/rralph21/devops_vitug_ralph_m6-backend:fb67193d0b3d09575393ecb8826b48ead235da19
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
